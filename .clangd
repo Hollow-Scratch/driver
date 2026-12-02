@@ -1,0 +1,10 @@
+CompileFlags:
+  Remove:
+    - -mrecord-mcount
+    - -fconserve-stack
+    - -fno-allow-store-data-races
+    - -ftrivial-auto-var-init=*
+    - -mindirect-branch*
+    - -mfunction-return*
+    - -mskip-rax-setup
+

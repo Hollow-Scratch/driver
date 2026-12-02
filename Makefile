@@ -1,4 +1,5 @@
 obj-m = driver.o
+ccflags-y = -DDEBUG
 
 KDIR :=/lib/modules/$(shell uname -r)/build
 
